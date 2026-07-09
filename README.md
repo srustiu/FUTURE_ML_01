@@ -10,7 +10,7 @@ The objective is to forecast future business sales using historical sales data. 
 
 Businesses need reliable demand forecasts to support inventory planning, staffing, logistics, and promotional decisions. This project uses historical sales patterns to predict future daily sales and generate actionable business recommendations.
 
-## Dataset
+### Dataset
 
 The project uses historical store sales data containing:
 
@@ -22,6 +22,7 @@ The project uses historical store sales data containing:
 
 The raw transaction-level data was aggregated into total daily sales for forecasting.
 
+> **Note:** The original `train.csv` dataset is not included in this repository because its file size exceeds the standard GitHub upload limit. Download the dataset separately and place `train.csv` inside the `data/` folder before running the notebook.
 ## Technologies Used
 
 - Python
@@ -120,7 +121,6 @@ The selected model was used to recursively forecast the next 30 days of total sa
 ```text
 FUTURE_ML_01/
 ├── data/
-│   ├── train.csv
 │   ├── future_sales_forecast.csv
 │   └── model_comparison.csv
 ├── images/
